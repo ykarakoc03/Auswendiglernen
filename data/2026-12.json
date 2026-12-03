@@ -349,5 +349,19 @@
    "2026-12-02",
    "2026-12-03"
   ]
+ },
+ {
+  "id": "mx79hsjwn58w",
+  "de": "Das ist hier nicht nötig",
+  "tr": "Buna burada gerek yok",
+  "d0": "2026-12-03",
+  "off": [
+   0,
+   1,
+   3,
+   7,
+   11,
+   21
+  ]
  }
 ]
